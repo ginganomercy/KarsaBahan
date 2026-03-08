@@ -1,0 +1,49 @@
+name: karsabahan
+description: Offline-first BOM Consolidator — Edge AI powered, Android 16 ready
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Database — Drift (SQLite, reactive streams, type-safe DSL)
+  # Functionally equivalent to WatermelonDB — reactive Observable -> Stream
+  drift: ^2.18.0
+  sqlite3_flutter_libs: ^0.5.0    # SQLite native libs
+  path_provider: ^2.1.0
+  path: ^1.9.0
+
+  # Edge AI — C++ FFI TFLite (true background Isolate)
+  tflite_flutter: ^0.12.1
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # File I/O + Sharing
+  share_plus: ^9.0.0
+  file_picker: ^8.0.0
+
+  # Storage
+  shared_preferences: ^2.2.0
+
+  # Premium typography
+  google_fonts: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Drift code generation
+  drift_dev: ^2.18.0
+  build_runner: ^2.4.0
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/karsabahan_semantic.tflite
+    - assets/vocab.json
