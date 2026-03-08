@@ -1,0 +1,90 @@
+# ═══════════════════════════════════════════════
+# KarsaBahan — Root .gitignore
+# ═══════════════════════════════════════════════
+
+# ────────────────────────────────────────────────
+# OS & Editor
+# ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.bak
+.history/
+
+# VS Code — user-specific settings only
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+# Allow: .vscode/extensions.json (team recommendations)
+
+# ────────────────────────────────────────────────
+# Python (ml/)
+# ────────────────────────────────────────────────
+ml/venv/
+ml/__pycache__/
+ml/**/__pycache__/
+ml/**/*.pyc
+ml/**/*.pyo
+ml/.env
+ml/models/*.keras           # Keras intermediate checkpoint (besar, tidak perlu)
+ml/models/*.h5              # Legacy Keras format
+ml/models/training_curve.png  # Plot output
+
+# INCLUDE (jangan diabaikan):
+# ml/models/karsabahan_semantic.tflite  ← model produksi kecil (0.16 MB)
+# ml/models/vocab.json                  ← vocab tokenizer
+# ml/data/karsabahan_training_data.csv  ← dataset training
+# ml/requirements.txt
+
+# ────────────────────────────────────────────────
+# Flutter (karsabahan_flutter/)
+# ────────────────────────────────────────────────
+karsabahan_flutter/.dart_tool/
+karsabahan_flutter/.flutter-plugins
+karsabahan_flutter/.flutter-plugins-dependencies
+karsabahan_flutter/.pub-cache/
+karsabahan_flutter/.pub/
+karsabahan_flutter/build/
+karsabahan_flutter/coverage/
+
+# IntelliJ / Android Studio
+karsabahan_flutter/.idea/
+karsabahan_flutter/**/*.iml
+karsabahan_flutter/**/*.ipr
+karsabahan_flutter/**/*.iws
+
+# Generated code — HARUS dibuat lokal via build_runner
+karsabahan_flutter/lib/data/database.g.dart
+
+# Android build artifacts
+karsabahan_flutter/android/app/debug/
+karsabahan_flutter/android/app/profile/
+karsabahan_flutter/android/app/release/
+karsabahan_flutter/android/.gradle/
+karsabahan_flutter/android/local.properties
+
+# Keystore & signing — SANGAT RAHASIA, jangan pernah commit
+*.jks
+*.keystore
+karsabahan_flutter/android/key.properties
+
+# Symbolication & obfuscation maps
+karsabahan_flutter/app.*.symbols
+karsabahan_flutter/app.*.map.json
+
+# INCLUDE (jangan diabaikan):
+# karsabahan_flutter/assets/karsabahan_semantic.tflite
+# karsabahan_flutter/assets/vocab.json
+# karsabahan_flutter/pubspec.yaml
+# karsabahan_flutter/pubspec.lock
+# karsabahan_flutter/android/app/build.gradle.kts
+# karsabahan_flutter/android/app/src/main/AndroidManifest.xml
+
+# ────────────────────────────────────────────────
+# Logs & Temporary
+# ────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
