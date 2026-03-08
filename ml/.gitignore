@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Model checkpoints — besar, tidak perlu di repo
+models/*.keras
+models/*.h5
+models/training_curve.png
+
+# KEEP (dikecualikan dari ignore):
+# models/karsabahan_semantic.tflite  ← model produksi (0.16 MB, COMMIT INI)
+# models/vocab.json                  ← tokenizer vocab (COMMIT INI)
+# data/karsabahan_training_data.csv  ← dataset
+# requirements.txt
+# scripts/*.py
